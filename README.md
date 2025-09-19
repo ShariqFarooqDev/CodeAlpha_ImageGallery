@@ -1,200 +1,126 @@
-<div align="left" style="position: relative;">
-<img src="https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/ec559a9f6bfd399b82bb44393651661b08aaf7ba/icons/folder-markdown-open.svg" align="right" width="30%" style="margin: -20px 0 0 20px;">
-<h1>CODEALPHA_IMAGEGALLERY</h1>
-<p align="left">
-	<em><code>❯ REPLACE-ME</code></em>
-</p>
-<p align="left">
-	<img src="https://img.shields.io/github/license/ShariqFarooqDev/CodeAlpha_ImageGallery?style=default&logo=opensourceinitiative&logoColor=white&color=0080ff" alt="license">
-	<img src="https://img.shields.io/github/last-commit/ShariqFarooqDev/CodeAlpha_ImageGallery?style=default&logo=git&logoColor=white&color=0080ff" alt="last-commit">
-	<img src="https://img.shields.io/github/languages/top/ShariqFarooqDev/CodeAlpha_ImageGallery?style=default&color=0080ff" alt="repo-top-language">
-	<img src="https://img.shields.io/github/languages/count/ShariqFarooqDev/CodeAlpha_ImageGallery?style=default&color=0080ff" alt="repo-language-count">
-</p>
-<p align="left"><!-- default option, no dependency badges. -->
-</p>
-<p align="left">
-	<!-- default option, no dependency badges. -->
-</p>
-</div>
-<br clear="right">
+# 🎨 Modern Art Gallery
 
-##  Table of Contents
-
-- [ Overview](#-overview)
-- [ Features](#-features)
-- [ Project Structure](#-project-structure)
-  - [ Project Index](#-project-index)
-- [ Getting Started](#-getting-started)
-  - [ Prerequisites](#-prerequisites)
-  - [ Installation](#-installation)
-  - [ Usage](#-usage)
-  - [ Testing](#-testing)
-- [ Project Roadmap](#-project-roadmap)
-- [ Contributing](#-contributing)
-- [ License](#-license)
-- [ Acknowledgments](#-acknowledgments)
+An interactive, responsive, and visually engaging **digital art gallery** built with HTML, CSS, and JavaScript.  
+It features category-based filtering, a dynamic masonry-style grid, and a lightbox with navigation and thumbnail previews.
 
 ---
 
-##  Overview
-
-<code>❯ REPLACE-ME</code>
+## 📑 Table of Contents
+- [Introduction](#-introduction)  
+- [Features](#-features)  
+- [Installation](#-installation)  
+- [Usage](#-usage)  
+- [Project Structure](#-project-structure)  
+- [Configuration](#-configuration)  
+- [Dependencies](#-dependencies)  
+- [Examples](#-examples)  
+- [Troubleshooting](#-troubleshooting)  
+- [Contributors](#-contributors)  
+- [License](#-license)  
 
 ---
 
-##  Features
-
-<code>❯ REPLACE-ME</code>
+## 🌟 Introduction
+**Modern Art Gallery** is a web-based gallery designed to showcase **digital art, photography, and creative works**.  
+It allows users to filter artworks by category, view them in a stylish masonry grid, and explore them using an immersive lightbox viewer.
 
 ---
 
-##  Project Structure
+## ✨ Features
+- 🎨 **Masonry Grid Layout** with dynamic row spans for a natural artistic feel.  
+- 🔎 **Filter System** to view works by category (Digital, Photography, Abstract, Nature, City).  
+- 🖼️ **Lightbox Viewer** with image zoom animations, captions, and smooth transitions.  
+- ⬅️➡️ **Navigation Controls** (prev/next, keyboard arrow keys).  
+- 🖱️ **Thumbnail Strip** for quick navigation between artworks.  
+- 📱 **Responsive Design** optimized for desktop, tablet, and mobile.  
+- 🎬 **Animations & Effects** for gallery items, hover states, and transitions.  
 
-```sh
-└── CodeAlpha_ImageGallery/
-    ├── LICENSE
-    ├── README.md
-    ├── images
-    │   ├── abstract1.jpg
-    │   ├── abstract2.jpg
-    │   ├── abstract3.jpg
-    │   ├── abstract4.jpg
-    │   ├── city1.jpg
-    │   ├── city2.jpg
-    │   ├── city3.jpg
-    │   ├── city4.jpg
-    │   ├── digitalart1.jpg
-    │   ├── digitalart2.jpg
-    │   ├── digitalart3.jpg
-    │   ├── digitalart4.jpg
-    │   ├── nature1.jpg
-    │   ├── nature2.jpg
-    │   ├── nature3.jpg
-    │   ├── nature4.jpg
-    │   ├── photography1.jpg
-    │   ├── photography2.jpg
-    │   ├── photography3.jpg
-    │   └── photography4.jpg
-    └── index.html
+---
+
+## ⚙️ Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/modern-art-gallery.git
+   ```
+2. Navigate into the project folder:
+   ```bash
+   cd modern-art-gallery
+   ```
+3. Place your **images** inside the `images/` directory.  
+   - Example: `images/digitalart1.jpg`, `images/nature1.jpg`, etc.  
+
+4. Open `index.html` in your browser. 🚀  
+
+---
+
+## 🖥️ Usage
+- Use the **filter buttons** to display artworks by category.  
+- Click on any image to open it in the **lightbox viewer**.  
+- Navigate using:
+  - Arrow buttons (Prev/Next)  
+  - Keyboard (`←`, `→`, `Esc`)  
+  - Thumbnail strip  
+
+---
+
+## 📂 Project Structure
+```
+modern-art-gallery/
+│── index.html       # Main entry point
+│── images/          # Image assets (digital, photography, nature, city, abstract)
+│── README.md        # Documentation
 ```
 
-
-###  Project Index
-<details open>
-	<summary><b><code>CODEALPHA_IMAGEGALLERY/</code></b></summary>
-	<details> <!-- __root__ Submodule -->
-		<summary><b>__root__</b></summary>
-		<blockquote>
-			<table>
-			<tr>
-				<td><b><a href='https://github.com/ShariqFarooqDev/CodeAlpha_ImageGallery/blob/master/index.html'>index.html</a></b></td>
-				<td><code>❯ REPLACE-ME</code></td>
-			</tr>
-			</table>
-		</blockquote>
-	</details>
-</details>
+*(Optional: You can split CSS and JS into separate files for better organization.)*
 
 ---
-##  Getting Started
 
-###  Prerequisites
-
-Before getting started with CodeAlpha_ImageGallery, ensure your runtime environment meets the following requirements:
-
-- **Programming Language:** HTML
-
-
-###  Installation
-
-Install CodeAlpha_ImageGallery using one of the following methods:
-
-**Build from source:**
-
-1. Clone the CodeAlpha_ImageGallery repository:
-```sh
-❯ git clone https://github.com/ShariqFarooqDev/CodeAlpha_ImageGallery
+## 🔧 Configuration
+You can update the **gallery data** in the `index.html` script section:  
+```js
+const galleryData = [
+  { id: 1, src: "images/digitalart1.jpg", alt: "Neon Dreams", category: "digital" },
+  { id: 2, src: "images/photography1.jpg", alt: "Urban Reflections", category: "photography" },
+  // Add more works...
+];
 ```
 
-2. Navigate to the project directory:
-```sh
-❯ cd CodeAlpha_ImageGallery
-```
-
-3. Install the project dependencies:
-
-echo 'INSERT-INSTALL-COMMAND-HERE'
-
-
-
-###  Usage
-Run CodeAlpha_ImageGallery using the following command:
-echo 'INSERT-RUN-COMMAND-HERE'
-
-###  Testing
-Run the test suite using the following command:
-echo 'INSERT-TEST-COMMAND-HERE'
-
----
-##  Project Roadmap
-
-- [X] **`Task 1`**: <strike>Implement feature one.</strike>
-- [ ] **`Task 2`**: Implement feature two.
-- [ ] **`Task 3`**: Implement feature three.
+- **`src`** → Image path  
+- **`alt`** → Title / Caption of the artwork  
+- **`category`** → Used for filtering  
 
 ---
 
-##  Contributing
-
-- **💬 [Join the Discussions](https://github.com/ShariqFarooqDev/CodeAlpha_ImageGallery/discussions)**: Share your insights, provide feedback, or ask questions.
-- **🐛 [Report Issues](https://github.com/ShariqFarooqDev/CodeAlpha_ImageGallery/issues)**: Submit bugs found or log feature requests for the `CodeAlpha_ImageGallery` project.
-- **💡 [Submit Pull Requests](https://github.com/ShariqFarooqDev/CodeAlpha_ImageGallery/blob/main/CONTRIBUTING.md)**: Review open PRs, and submit your own PRs.
-
-<details closed>
-<summary>Contributing Guidelines</summary>
-
-1. **Fork the Repository**: Start by forking the project repository to your github account.
-2. **Clone Locally**: Clone the forked repository to your local machine using a git client.
-   ```sh
-   git clone https://github.com/ShariqFarooqDev/CodeAlpha_ImageGallery
-   ```
-3. **Create a New Branch**: Always work on a new branch, giving it a descriptive name.
-   ```sh
-   git checkout -b new-feature-x
-   ```
-4. **Make Your Changes**: Develop and test your changes locally.
-5. **Commit Your Changes**: Commit with a clear message describing your updates.
-   ```sh
-   git commit -m 'Implemented new feature x.'
-   ```
-6. **Push to github**: Push the changes to your forked repository.
-   ```sh
-   git push origin new-feature-x
-   ```
-7. **Submit a Pull Request**: Create a PR against the original project repository. Clearly describe the changes and their motivations.
-8. **Review**: Once your PR is reviewed and approved, it will be merged into the main branch. Congratulations on your contribution!
-</details>
-
-<details closed>
-<summary>Contributor Graph</summary>
-<br>
-<p align="left">
-   <a href="https://github.com{/ShariqFarooqDev/CodeAlpha_ImageGallery/}graphs/contributors">
-      <img src="https://contrib.rocks/image?repo=ShariqFarooqDev/CodeAlpha_ImageGallery">
-   </a>
-</p>
-</details>
+## 📦 Dependencies
+- [Font Awesome](https://cdnjs.com/libraries/font-awesome) (for navigation icons).  
+  ```html
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  ```
+- No other external dependencies.  
 
 ---
 
-##  License
+## 🎬 Examples
+- 🖼️ Masonry grid auto-fills with artworks.  
+- 🔎 Clicking an image opens a full lightbox view.  
+- 🎛️ Filter buttons instantly reload the gallery by category.  
+- 📱 Works seamlessly across devices.  
 
-This project is protected under the [SELECT-A-LICENSE](https://choosealicense.com/licenses) License. For more details, refer to the [LICENSE](https://choosealicense.com/licenses/) file.
+---
+
+## 🛠️ Troubleshooting
+- **Images not loading?**  
+  - Ensure the `images/` directory exists and paths in `galleryData` are correct.  
+- **Lightbox not working?**  
+  - Check JavaScript console for errors.  
+  - Verify that `DOMContentLoaded` properly initializes the gallery.  
 
 ---
 
-##  Acknowledgments
-
-- List any resources, contributors, inspiration, etc. here.
+## 👨‍💻 Contributors
+- **Shariq Farooq** – Developer & Curator  
 
 ---
+
+## 📜 License
+This project is licensed under the **MIT License** – feel free to use, modify, and distribute.  
